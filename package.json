@@ -1,5 +1,5 @@
 {
-  "name": "portwatch",
+  "name": "@codewithyuvi/portwatch",
   "version": "1.0.0",
   "description": "Know what's listening. Know what's running. Take control. A production-quality port & process inspector CLI/TUI.",
   "type": "module",
@@ -71,5 +71,8 @@
   "homepage": "https://github.com/codewithyuvi06/PORTWATCH#readme",
   "bugs": {
     "url": "https://github.com/codewithyuvi06/PORTWATCH/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
