@@ -61,7 +61,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for detailed design decisions a
 ### From Source
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/codewithyuvi06/PORTWATCH.git
 cd PortWatch
 npm ci
 npm run build

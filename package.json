@@ -63,5 +63,13 @@
     "typescript-eslint": "^8.79.0",
     "vite": "^6.4.6",
     "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codewithyuvi06/PORTWATCH.git"
+  },
+  "homepage": "https://github.com/codewithyuvi06/PORTWATCH#readme",
+  "bugs": {
+    "url": "https://github.com/codewithyuvi06/PORTWATCH/issues"
   }
 }

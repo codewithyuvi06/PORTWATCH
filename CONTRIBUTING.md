@@ -28,7 +28,7 @@ PORTWATCH aims to provide a reliable, safe, and developer-friendly tool for insp
 ### Clone the Repository
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/codewithyuvi06/PORTWATCH.git
 cd PortWatch
 npm ci
 ```
